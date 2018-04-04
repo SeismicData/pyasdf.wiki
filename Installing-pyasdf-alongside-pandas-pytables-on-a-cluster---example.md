@@ -19,11 +19,15 @@ Then I create a new conda environment with *python 2.7.14* and activate it:
 [malcolcw@hpc-login2 malcolcw]$ source activate py27
 ```
 
-Next I install some *pyasdf 0.4.0* dependencies via *pip* - per installation instructions:
+Next I install some *pyasdf 0.4.0* dependencies via *conda* - per installation instructions:
 ```bash
-[malcolcw@hpc-login2 malcolcw]$ conda install -c conda-forge obspy colorama pytest pip flake8 dill prov mpi4py
+[malcolcw@hpc-login2 malcolcw]$ conda install -c conda-forge obspy colorama pytest pip flake8 dill prov
 ```
 
+and *mpi4py* via *pip*:
+```bash
+[malcolcw@hpc-login2 malcolcw]$ pip install mpi4py
+```
 Now I build *h5py* against the *HDF5* library provided on the cluster, using *pip*:
 ```bash
 [malcolcw@hpc-login2 malcolcw]$ export CC=mpicc
